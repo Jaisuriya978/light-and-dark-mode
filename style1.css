@@ -1,0 +1,89 @@
+
+:root {
+  --bg-light: #ffffff;
+  --text-light: #212529;
+  --bg-dark: #121212;
+  --text-dark: #f1f1f1;
+
+  --primary: #0d6efd; 
+}
+
+body {
+  background-color: var(--bg-light);
+  color: var(--text-light);
+  transition: background-color 0.6s, color 0.6s;
+}
+
+body.dark-mode {
+  background-color: var(--bg-dark);
+  color: var(--text-dark);
+}
+
+
+.navbar {
+  background-color: inherit;
+  border-bottom: 1px solid #ddd;
+}
+
+body.dark-mode .navbar {
+  border-color: #333;
+}
+
+.navbar-brand {
+  color: var(--primary) !important;
+}
+
+
+.card {
+  background-color: #f8f9fa;
+  border: none;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+
+body.dark-mode .card {
+  background-color: #1e1e1e;
+  color: var(--text-dark);
+}
+
+.card h5 {
+  color: var(--primary);
+}
+
+
+.btn-primary {
+  background-color: var(--primary);
+  border-color: var(--primary);
+}
+
+
+.alert-info {
+  border-left: 5px solid var(--primary);
+}
+
+body.dark-mode .alert-info {
+  background-color: #1f3b4d;
+  color: #cfe8ff;
+}
+
+
+body.theme-blue {
+  --primary: #0d6efd;
+}
+
+body.theme-green {
+  --primary: #198754;
+}
+
+body.theme-purple {
+  --primary: #6f42c1;
+}
+
+body.theme-red {
+  --primary: #dc3545;
+}
